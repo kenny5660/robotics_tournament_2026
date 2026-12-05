@@ -1,0 +1,371 @@
+{
+  "constants": {
+    "pipe_inner_diameter_mm": 190.2,
+    "pipe_length_mm": 1200.0,
+    "hole_mm": 120.0,
+    "hole_edge_offset_mm": 100.0,
+    "patch_mm": 50.0,
+    "bend_deg": 15.0,
+    "tee_deg": 45.0
+  },
+  "hull": {
+    "layers": [
+      {
+        "z": 12.0,
+        "L": 130.0,
+        "W": 70.0
+      },
+      {
+        "z": 24.0,
+        "L": 132.0,
+        "W": 74.0
+      },
+      {
+        "z": 37.0,
+        "L": 134.0,
+        "W": 78.0
+      },
+      {
+        "z": 52.0,
+        "L": 138.0,
+        "W": 80.0
+      },
+      {
+        "z": 60.0,
+        "L": 140.0,
+        "W": 82.0
+      },
+      {
+        "z": 72.0,
+        "L": 146.0,
+        "W": 100.0
+      },
+      {
+        "z": 84.0,
+        "L": 150.0,
+        "W": 110.0
+      },
+      {
+        "z": 96.0,
+        "L": 148.0,
+        "W": 106.0
+      },
+      {
+        "z": 108.0,
+        "L": 136.0,
+        "W": 86.0
+      }
+    ],
+    "length_mm": 150.0,
+    "width_mm": 110.0,
+    "height_mm": 108.0
+  },
+  "cross_section": [
+    {
+      "z_mm": 12.0,
+      "hull_width_mm": 70.0,
+      "pipe_chord_mm": 92.49,
+      "clearance_each_side_mm": 11.24
+    },
+    {
+      "z_mm": 24.0,
+      "hull_width_mm": 74.0,
+      "pipe_chord_mm": 126.31,
+      "clearance_each_side_mm": 26.16
+    },
+    {
+      "z_mm": 37.0,
+      "hull_width_mm": 78.0,
+      "pipe_chord_mm": 150.58,
+      "clearance_each_side_mm": 36.29
+    },
+    {
+      "z_mm": 52.0,
+      "hull_width_mm": 80.0,
+      "pipe_chord_mm": 169.55,
+      "clearance_each_side_mm": 44.77
+    },
+    {
+      "z_mm": 60.0,
+      "hull_width_mm": 82.0,
+      "pipe_chord_mm": 176.77,
+      "clearance_each_side_mm": 47.39
+    },
+    {
+      "z_mm": 72.0,
+      "hull_width_mm": 100.0,
+      "pipe_chord_mm": 184.5,
+      "clearance_each_side_mm": 42.25
+    },
+    {
+      "z_mm": 84.0,
+      "hull_width_mm": 110.0,
+      "pipe_chord_mm": 188.9,
+      "clearance_each_side_mm": 39.45
+    },
+    {
+      "z_mm": 96.0,
+      "hull_width_mm": 106.0,
+      "pipe_chord_mm": 190.19,
+      "clearance_each_side_mm": 42.1
+    },
+    {
+      "z_mm": 108.0,
+      "hull_width_mm": 86.0,
+      "pipe_chord_mm": 188.44,
+      "clearance_each_side_mm": 51.22
+    }
+  ],
+  "straight_yaw": [
+    {
+      "z": 12.0,
+      "L": 130.0,
+      "W": 70.0,
+      "half_chord": 46.24,
+      "max_yaw_deg": 33.0
+    },
+    {
+      "z": 24.0,
+      "L": 132.0,
+      "W": 74.0,
+      "half_chord": 63.16,
+      "max_yaw_deg": 69.0
+    },
+    {
+      "z": 37.0,
+      "L": 134.0,
+      "W": 78.0,
+      "half_chord": 75.29,
+      "max_yaw_deg": 90.0
+    },
+    {
+      "z": 52.0,
+      "L": 138.0,
+      "W": 80.0,
+      "half_chord": 84.77,
+      "max_yaw_deg": 90.0
+    },
+    {
+      "z": 60.0,
+      "L": 140.0,
+      "W": 82.0,
+      "half_chord": 88.39,
+      "max_yaw_deg": 90.0
+    },
+    {
+      "z": 72.0,
+      "L": 146.0,
+      "W": 100.0,
+      "half_chord": 92.25,
+      "max_yaw_deg": 90.0
+    },
+    {
+      "z": 84.0,
+      "L": 150.0,
+      "W": 110.0,
+      "half_chord": 94.45,
+      "max_yaw_deg": 90.0
+    },
+    {
+      "z": 96.0,
+      "L": 148.0,
+      "W": 106.0,
+      "half_chord": 95.1,
+      "max_yaw_deg": 90.0
+    },
+    {
+      "z": 108.0,
+      "L": 136.0,
+      "W": 86.0,
+      "half_chord": 94.22,
+      "max_yaw_deg": 90.0
+    }
+  ],
+  "straight_yaw_limit_deg": 33.0,
+  "wheel": {
+    "radius_mm": 21.6,
+    "width_mm": 22.0,
+    "centre_y_mm": 25.0,
+    "contact_y_mm": 36.0,
+    "contact_z_mm": 7.08,
+    "axle_z_mm": 25.67
+  },
+  "junction": {
+    "feasible": true,
+    "max_margin_mm": 11.16,
+    "clearance": {
+      "min_mm": 11.24,
+      "straight_mm": 11.24,
+      "turn_mm": 11.24,
+      "branch_mm": 11.24
+    },
+    "path": [
+      [
+        -250.0,
+        0.0,
+        0.0
+      ],
+      [
+        -230.0,
+        0.0,
+        0.0
+      ],
+      [
+        -210.0,
+        0.0,
+        0.0
+      ],
+      [
+        -190.0,
+        0.0,
+        0.0
+      ],
+      [
+        -170.0,
+        0.0,
+        0.0
+      ],
+      [
+        -150.0,
+        0.0,
+        0.0
+      ],
+      [
+        -130.0,
+        0.0,
+        0.0
+      ],
+      [
+        -110.0,
+        0.0,
+        0.0
+      ],
+      [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      [
+        -70.0,
+        0.0,
+        0.0
+      ],
+      [
+        -50.0,
+        0.0,
+        0.0
+      ],
+      [
+        -30.0,
+        0.0,
+        0.0
+      ],
+      [
+        -10.0,
+        0.0,
+        0.0
+      ],
+      [
+        10.0,
+        0.0,
+        0.0
+      ],
+      [
+        30.0,
+        10.0,
+        5.0
+      ],
+      [
+        20.0,
+        10.0,
+        14.999999999999998
+      ],
+      [
+        20.0,
+        10.0,
+        25.0
+      ],
+      [
+        30.0,
+        20.0,
+        35.0
+      ],
+      [
+        30.0,
+        30.0,
+        45.0
+      ],
+      [
+        50.0,
+        50.0,
+        45.0
+      ],
+      [
+        70.0,
+        70.0,
+        45.0
+      ],
+      [
+        90.0,
+        90.0,
+        45.0
+      ],
+      [
+        110.0,
+        110.0,
+        45.0
+      ],
+      [
+        130.0,
+        130.0,
+        45.0
+      ],
+      [
+        150.0,
+        150.0,
+        45.0
+      ]
+    ]
+  },
+  "sensitivity_fitting_radius": [
+    {
+      "fitting_radius_mm": 95.1,
+      "max_margin_mm": 11.16,
+      "feasible": true
+    },
+    {
+      "fitting_radius_mm": 93.0,
+      "max_margin_mm": 10.61,
+      "feasible": true
+    },
+    {
+      "fitting_radius_mm": 91.0,
+      "max_margin_mm": 10.06,
+      "feasible": true
+    },
+    {
+      "fitting_radius_mm": 89.0,
+      "max_margin_mm": 9.62,
+      "feasible": true
+    }
+  ],
+  "budget": {
+    "mass_assumed_kg": 1.1,
+    "cruise_speed_m_s": 0.18,
+    "accel_m_s2": 0.4,
+    "wheel_radius_mm": 21.6,
+    "rolling_force_N": 1.326,
+    "wheel_torque_total_Nm": 0.0286,
+    "wheel_torque_each_Nm": 0.0143,
+    "yaw_scrub_torque_Nm": 0.1287,
+    "wheel_rpm_at_cruise": 79.6,
+    "motor_power_W": 0.239,
+    "elec_power_W": 1.0,
+    "energy_2min_Wh": 0.041,
+    "qual_track_mm": 3900.0,
+    "final_track_mm": 6750.0,
+    "qual_time_s": 24.3,
+    "final_time_s": 48.1,
+    "time_limit_s": 120
+  }
+}
